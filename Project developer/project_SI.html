@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width: device-width, initial-scale = 1.0"/>
+        <title>Developer's Page</title>
+        <link rel="stylesheet" href="project.css"/>
+        <link rel="icon" href="./photos/icon2.jpeg"/>
+        <style>
+            body{
+                /*background-color: #f0f2f5;    */
+                 background-color: antiquewhite;
+            }
+        </style>
+    </head>
+    <body>
+        
+        <div class="data">
+                <nav>
+                    <a href="project.html">Home</a>
+                    <a href="project_SI.html">Sign Up</a>
+                    <a href="project_LI.html">Login In</a>
+                    <a href="about.html">About</a>
+                </nav>
+        </div>
+
+        <div class="form">
+            <form action="project.php" method="post">
+                <h2>Create an Account</h2>
+
+                <label for="first">First Name:</label>
+                <input type="text" name="First" placeholder="Enter your First Name" required/>
+                <br>
+                <br>
+                <label for="last">Last Name:</label>
+                <input type="text" name="Last" placeholder="Enter your last name" required/>
+                <br>
+                <br>
+                <label for="email">Email:</label>
+                <input type="email" name="email" placeholder="Enter Your email" required/>
+                <br>
+                <br>
+                <label for="password">Password:</label>
+                <input type="password" name="password" placeholder="Enter Your Password" required/>
+                <br>
+                <br>
+                <label for="date">Date of Birth:</label>
+                <input type="date" name="date" required/>
+                <br>
+                <br>
+                <label for="number">Phone No.</label>
+                <input type="number" name="phone" placeholder="Enter Your Phone No." required/>
+                <br>
+                <br>
+                <label>Gender:</label>
+                <div class="gender-group">
+                    <input type="radio" id="male" name="gender" value="Male"/>
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="Female"/>
+                    <label for="female">Female</label>
+                    <input type="radio" id="other" name="gender" value="Other"/>
+                    <label for="other">Other</label>
+                </div>
+                <br>
+                <br>
+                <label for="field"> What is your field? </label>
+                    
+                    <select name="field">
+                        <option value="AI">Artificial Intelligence</option>
+                        <option value="ML">Machine Learning </option>
+                        <option value="DS">Data Science</option>
+                        <option value="WD">Web Development</option>
+                        <option value="AAD">Andriod App Development</option>
+                    </select>
+
+                    <br><br>
+
+                    <input type="submit" value="Submit Form"/>
+                
+            </form>
+        </div>
+    </body>
+</html>
